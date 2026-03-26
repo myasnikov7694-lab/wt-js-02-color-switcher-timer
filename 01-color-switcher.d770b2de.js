@@ -1,0 +1,2 @@
+let t=document.querySelector("button[data-start]"),e=document.querySelector("button[data-stop]"),a=document.querySelector("body"),r=null;t.addEventListener("click",()=>{t.disabled=!0,r=setInterval(()=>{a.style.backgroundColor=`#${Math.floor(0xffffff*Math.random()).toString(16).padStart(6,0)}`},1e3)}),e.addEventListener("click",()=>{clearInterval(r),t.disabled=!1});
+//# sourceMappingURL=01-color-switcher.d770b2de.js.map
