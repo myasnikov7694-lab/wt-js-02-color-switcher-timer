@@ -1,0 +1,26 @@
+{
+  "name": "wt-js-02-color-switcher-timer",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel src/*.html",
+    "build": "parcel build src/*.html --public-url /wt-js-02-color-switcher-timer/",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myasnikov7694-lab/wt-js-02-color-switcher-timer.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "flatpickr": "^4.6.13",
+    "notiflix": "^3.2.6"
+  },
+  "devDependencies": {
+    "gh-pages": "^5.0.0",
+    "parcel": "^2.8.3",
+    "parcel-reporter-clean-dist": "^1.0.4",
+    "posthtml-include": "^1.7.4"
+  }
+}
